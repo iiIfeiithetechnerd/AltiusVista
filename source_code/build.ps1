@@ -19,6 +19,6 @@ if ($LASTEXITCODE -eq 0){
     Write-Host "[+] Compilation successful! Running the application..." 
     & ".\run.ps1"
 } else {
-    Write-Error "[-] Compilation failed. Please check the output for errors." 
+    Write-Error "[-] Compilation failed. Please check the output in the terminal for errors." 
     Exit 1
 }
