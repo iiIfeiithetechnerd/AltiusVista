@@ -96,7 +96,7 @@ build.sh
 > build.sh will handle everything, so there is no need to do this manually.
 
    
-##### For Arch Linxu:
+##### For Arch Linux:
 ##### For build_arch.sh:
 1. Make build_arch.sh executeable:
 ```
